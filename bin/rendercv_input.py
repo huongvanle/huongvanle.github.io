@@ -44,6 +44,20 @@ def convert(data: dict) -> dict:
         sections = {"Profile": [summary.strip()], **sections}
         cv["sections"] = sections
 
+    # al-folio renders a `bullet` entry by running its markdown through the
+    # generic branch of the CV layout, which is how a section whose name the
+    # layout does not recognise gets displayed at all. RenderCV has no such
+    # entry: its equivalent is a bare string. Unwrap them.
+    for name, entries in sections.items():
+        if not isinstance(entries, list):
+            continue
+        sections[name] = [
+            entry["bullet"]
+            if isinstance(entry, dict) and set(entry) == {"bullet"}
+            else entry
+            for entry in entries
+        ]
+
     for entries in sections.values():
         if not isinstance(entries, list):
             continue

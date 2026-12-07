@@ -97,75 +97,27 @@ cv:
         url: https://tdcommons.ai/benchmark/admet_group/2caco2/
         summary: Achieved with the CaliciBoost model, MAE 0.2560 ± 0.006 over five seeds.
 
-    Publications:
-      - title: Fatty acid regulation and phosphatidylethanolamine biosynthesis are important for hepatitis E virus replication
-        authors:
-          - Yadav KK, Bhandari M, Mahsoub HM, Park YB, <b>Le HV</b>, Choi JM, Brown HM, Rajashekara G, Kenney SP, Meng X-J
-        publisher: Proceedings of the National Academy of Sciences 123(27)
-        releaseDate: 2026
-        url: https://doi.org/10.1073/pnas.2614150123
+    Journal articles:
+      - bullet: "**Fatty acid regulation and phosphatidylethanolamine biosynthesis are important for hepatitis E virus replication.** Yadav KK, Bhandari M, Mahsoub HM, Park YB, **Le HV**, Choi JM, Brown HM, Rajashekara G, Kenney SP, Meng X-J. *Proceedings of the National Academy of Sciences* 123(27), 2026. [doi:10.1073/pnas.2614150123](https://doi.org/10.1073/pnas.2614150123)"
+      - bullet: "**CaliciBoost: performance-driven evaluation of molecular representations for Caco-2 permeability prediction.** **Le HV**, Ren W, Kim J, Yun Y, Park YB, Kim YJ, Han BK, Choi I, Park J-I, Yun H-y, Choi J-M. *Journal of Cheminformatics* 17, 184, 2025. First author. [doi:10.1186/s13321-025-01137-7](https://doi.org/10.1186/s13321-025-01137-7)"
+      - bullet: "**Changing trends in internet startup value propositions, from the perspective of the customer.** **Le HV**, Suh M. *Technological Forecasting and Social Change* 146, 853–864, 2019. First author. [doi:10.1016/j.techfore.2018.06.021](https://doi.org/10.1016/j.techfore.2018.06.021)"
 
-      - title: "CaliciBoost: Performance-driven evaluation of molecular representations for Caco-2 permeability prediction"
-        authors:
-          - <b>Le HV</b>, Ren W, Kim J, Yun Y, Park YB, Kim YJ, Han BK, Choi I, Park J-I, Yun H-y, Choi J-M
-        publisher: Journal of Cheminformatics 17, 184
-        releaseDate: 2025
-        url: https://doi.org/10.1186/s13321-025-01137-7
+    Conference papers and abstracts:
+      - bullet: "**Regulation of phosphorylated VGLL1 by the positively charged binding pocket on the surface of TEAD4.** Choi M, **Le H**, Park Y, Yun Y, Kim J, Wilianto J, Shadiev N, Sung C, Ku B, Chang K-Y, Won J. *Cancer Research* 84(6_Suppl), 7384 — AACR Annual Meeting 2024, San Diego."
+      - bullet: "**Advanced human–AI interface for the drug discovery process: Pharmaco-Net.** Choi JM, **Le HV**, Tran TT, Park J, Wilianto W, Shadiev N, Yun YK, Sung C, Park YB. AsCA 2022, Jeju, Republic of Korea."
+      - bullet: "**Data preprocessing and docking site discovery using NLP for in silico drug discovery.** Yun YK, Choi JM, **Le HV**, Mailibay D, Wilianto J, Park JH, Shadiev N, Sung C, Kim YK. *Journal of KIISE*, 585–587, 2022."
 
-      - title: Method and apparatus for analyzing compounds
-        authors:
-          - Choi JM, Park YB, Sung C, <b>Le VH</b>, Tran TT, Yun YK, Wilianto J, Kim JH, Lee SH, Jeon EJ, Lim WB, Han YK
-        publisher: KR Patent 10-3053823, registered 22 November 2026 — the automated representation selection and feature-importance method behind CaliciBoost
-        releaseDate: 2026
-
-      - title: Multi-instance GPU-based system for discovering drug candidate
-        authors:
-          - Choi JM, Park YB, Sung C, <b>Le VH</b>, Tran TT, Yun YK, Park JH, Wilianto J, Shadiev N
-        publisher: US Patent 12,505,901 (App. 18/878,959); KR Patent 10-2708758
-        releaseDate: 2025
-
-      - title: Discovery system for candidates based on target protein structures and its operation method
-        authors:
-          - Choi JM, Park YB, Sung C, <b>Le VH</b>, Tran TT, Yun YK, Park JH, Wilianto J, Shadiev N
-        publisher: US Patent Application 18/878,969; KR Patent 10-2736525
-        releaseDate: 2025
-
-      - title: New drug candidate discovery system and computer program implementing new drug candidate discovery platform
-        authors:
-          - Choi JM, Park JH, Wilianto J, <b>Le VH</b>, Mailibay D, Shadiev N, Yun YK, Sung C, Park YB
-        publisher: US Patent Application 18/276,808; KR Patents 10-2496208 and 10-2765955
-        releaseDate: 2025
-
-      - title: Compositions and manufacturing processes for candidates identified in silico
-        authors:
-          - Choi JM, Park YB, Sung C, <b>Le VH</b>, Tran TT, Yun YK, Wilianto J, et al.
-        publisher: Coronavirus proliferation inhibitor, antiviral agent, target substance control agent and ruminant methane inhibitor — KR Patents 10-2993450, 10-2909257, 10-2909258 and 10-2909259
-        releaseDate: 2026
-
-      - title: Regulation of phosphorylated VGLL1 by the positively charged binding pocket on the surface of TEAD4
-        authors:
-          - Choi J, <b>Le H</b>, Park Y, Yun Y, Kim J, Wilianto J, Shadiev N, Sung C, Ku B, Chang K-Y, Won M
-        publisher: AACR Annual Meeting 2024, San Diego
-        releaseDate: 2024
-
-      - title: "Advanced human-AI interface for the drug discovery process, Pharmaco-Net"
-        authors:
-          - Choi JM, <b>Le HV</b>, Tran TT, Park J, Wilianto W, Shadiev N, Yun YK, Sung C, Park YB
-        publisher: AsCA 2022, Jeju
-        releaseDate: 2022
-
-      - title: Data preprocessing and docking site discovery using NLP for in silico drug discovery
-        authors:
-          - Yun YK, Choi JM, <b>Le HV</b>, Mailibay D, Wilianto J, Park JH, Shadiev N, Sung C, Kim YK
-        publisher: Journal of KIISE, 585–587
-        releaseDate: 2022
-
-      - title: Changing trends in internet startup value propositions, from the perspective of customer
-        authors:
-          - <b>Le HV</b>, Suh M
-        publisher: Technological Forecasting and Social Change 146, 853–864
-        releaseDate: 2019
-        url: https://doi.org/10.1016/j.techfore.2018.06.021
+    Patents:
+      - bullet: "**Method and apparatus for analyzing compounds.** KR 10-3053823, registered 22 November 2026. The automated representation selection and feature-importance method behind CaliciBoost. [KIPRIS](https://doi.org/10.8080/1020250162645)"
+      - bullet: "**Composition for inhibiting coronavirus proliferation.** KR 10-2993450, registered 15 July 2026; a further application is under examination. [KIPRIS](https://doi.org/10.8080/1020250024671)"
+      - bullet: "**Method and device for manufacturing an antiviral agent.** KR 10-2909257, registered 2 January 2026. [KIPRIS](https://doi.org/10.8080/1020250020638)"
+      - bullet: "**Method and device for manufacturing a target substance control agent.** KR 10-2909259, registered 2 January 2026. [KIPRIS](https://doi.org/10.8080/1020240186557)"
+      - bullet: "**Composition for inhibiting methane production in ruminant animals.** KR 10-2909258, registered 2 January 2026. [KIPRIS](https://doi.org/10.8080/1020240190635)"
+      - bullet: "**System for discovering new drug candidates.** KR 10-2765955, registered 5 February 2025. [KIPRIS](https://doi.org/10.8080/1020230148987)"
+      - bullet: "**Multi-instance GPU-based system for discovering drug candidates.** US 12,505,901, granted 2025; KR 10-2708758, registered 13 September 2024. [US](https://patents.google.com/patent/US12505901B2) · [KIPRIS](https://doi.org/10.8080/1020230184594)"
+      - bullet: "**Target protein structure-based candidate discovery system predicting binding affinity.** US application 18/878,969; KR 10-2736525, registered 26 November 2024. [KIPRIS](https://doi.org/10.8080/1020230197930)"
+      - bullet: "**New drug candidate discovery system and platform computer program.** US application 18/276,808; KR 10-2496208, registered 1 February 2023. [KIPRIS](https://doi.org/10.8080/1020220022030)"
+      - bullet: "**No-code web-cloud platform integrating multiple AI models for drug and functional substance discovery.** KR application 10-2024-0082805, under examination. [KIPRIS](https://doi.org/10.8080/1020240082805)"
 
     Skills:
       - name: Machine learning
