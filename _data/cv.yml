@@ -65,7 +65,7 @@ cv:
           - Built and benchmarked molecular property and ADMET prediction models, including a multitask model now in production.
           - First author of CaliciBoost (<i>Journal of Cheminformatics</i>, 2025), ranked first on the TDC Caco-2 permeability leaderboard.
           - Carried out structure-based modelling — docking, molecular dynamics and MM/PBSA — for collaborative studies, including a 2026 <i>PNAS</i> paper on hepatitis E virus replication.
-          - Co-inventor on three US patents covering GPU-based drug discovery systems.
+          - Co-inventor on a granted US patent and nine registered Korean patents, covering AI-based discovery systems and the compounds found with them.
           - Lead computational design campaigns for peptide and antibody therapeutics, and represent the company in national research consortia.
 
       - company: Appen
@@ -112,23 +112,35 @@ cv:
         releaseDate: 2025
         url: https://doi.org/10.1186/s13321-025-01137-7
 
+      - title: Method and apparatus for analyzing compounds
+        authors:
+          - Choi JM, Park YB, Sung C, <b>Le VH</b>, Tran TT, Yun YK, Wilianto J, Kim JH, Lee SH, Jeon EJ, Lim WB, Han YK
+        publisher: KR Patent 10-3053823, registered 22 November 2026 — the automated representation selection and feature-importance method behind CaliciBoost
+        releaseDate: 2026
+
       - title: Multi-instance GPU-based system for discovering drug candidate
         authors:
           - Choi JM, Park YB, Sung C, <b>Le VH</b>, Tran TT, Yun YK, Park JH, Wilianto J, Shadiev N
-        publisher: US Patent 12,505,901 (App. 18/878,959)
+        publisher: US Patent 12,505,901 (App. 18/878,959); KR Patent 10-2708758
         releaseDate: 2025
 
       - title: Discovery system for candidates based on target protein structures and its operation method
         authors:
           - Choi JM, Park YB, Sung C, <b>Le VH</b>, Tran TT, Yun YK, Park JH, Wilianto J, Shadiev N
-        publisher: US Patent Application 18/878,969
+        publisher: US Patent Application 18/878,969; KR Patent 10-2736525
         releaseDate: 2025
 
       - title: New drug candidate discovery system and computer program implementing new drug candidate discovery platform
         authors:
           - Choi JM, Park JH, Wilianto J, <b>Le VH</b>, Mailibay D, Shadiev N, Yun YK, Sung C, Park YB
-        publisher: US Patent Application 18/276,808
+        publisher: US Patent Application 18/276,808; KR Patents 10-2496208 and 10-2765955
         releaseDate: 2025
+
+      - title: Compositions and manufacturing processes for candidates identified in silico
+        authors:
+          - Choi JM, Park YB, Sung C, <b>Le VH</b>, Tran TT, Yun YK, Wilianto J, et al.
+        publisher: Coronavirus proliferation inhibitor, antiviral agent, target substance control agent and ruminant methane inhibitor — KR Patents 10-2993450, 10-2909257, 10-2909258 and 10-2909259
+        releaseDate: 2026
 
       - title: Regulation of phosphorylated VGLL1 by the positively charged binding pocket on the surface of TEAD4
         authors:
@@ -176,6 +188,6 @@ cv:
       - name: Vietnamese
         summary: Native
       - name: English
-        summary: IELTS 7.0 (2012), TOEIC 895 (2019)
+        summary: TOEIC 925 (2026), IELTS 7.0 (2012)
       - name: Korean
         summary: TOPIK level 5 (2019)

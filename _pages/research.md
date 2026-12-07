@@ -7,7 +7,7 @@ nav: true
 nav_order: 1
 ---
 
-**In brief.** I lead the AI team at Calici Co., Ltd. in Daejeon, South Korea. I am first author of [CaliciBoost](https://doi.org/10.1186/s13321-025-01137-7) (_Journal of Cheminformatics_, 2025), which ranks **first on the Therapeutics Data Commons Caco-2 permeability benchmark**, a co-author on a 2026 [_PNAS_](https://doi.org/10.1073/pnas.2614150123) study of hepatitis E virus replication, and co-inventor on **three US patents** in GPU-based drug discovery. I came to this field from information science, with no formal training in biology or machine learning, and learned it by building systems that had to work. I am now looking for a PhD position.
+**In brief.** I lead the AI team at Calici Co., Ltd. in Daejeon, South Korea. I am first author of [CaliciBoost](https://doi.org/10.1186/s13321-025-01137-7) (_Journal of Cheminformatics_, 2025), which ranks **first on the Therapeutics Data Commons Caco-2 permeability benchmark**, a co-author on a 2026 [_PNAS_](https://doi.org/10.1073/pnas.2614150123) study of hepatitis E virus replication, and co-inventor on a granted US patent and **nine registered Korean patents** — both the discovery systems and the compounds found with them. I came to this field from information science, with no formal training in biology or machine learning, and learned it by building systems that had to work. I am now looking for a PhD position.
 
 Most of what I do comes back to one question: **when should you believe what a model says about a molecule?** The honest answer is often "less than the number suggests" — and that gap is what I would like to spend a doctorate on.
 
