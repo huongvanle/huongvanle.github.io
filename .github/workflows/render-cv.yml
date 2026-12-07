@@ -9,6 +9,7 @@ on:
       - "assets/rendercv/design.yaml"
       - "assets/rendercv/locale.yaml"
       - "assets/rendercv/settings.yaml"
+      - "bin/rendercv_input.py"
   workflow_call:
   workflow_dispatch:
 permissions:
@@ -42,8 +43,15 @@ jobs:
             echo "Missing RenderCV config file!"
             exit 1
           fi
-          rendercv render $cv_file --settings $settings
-          rm assets/rendercv/rendercv_output/*.typ
+          # al-folio and RenderCV v2 disagree about this file's schema, so
+          # translate it rather than keeping two copies that drift apart.
+          # The generated input sits in _data/ because settings.yaml resolves
+          # its output paths relative to the file being rendered.
+          rendercv_input=_data/.rendercv-input.yml
+          python3 bin/rendercv_input.py "$cv_file" "$rendercv_input"
+          rendercv render "$rendercv_input" --settings $settings
+          rm -f "$rendercv_input"
+          rm -f assets/rendercv/rendercv_output/*.typ
       - name: Upload rendercv_output as an artifact
         uses: actions/upload-artifact@v7
         with:
